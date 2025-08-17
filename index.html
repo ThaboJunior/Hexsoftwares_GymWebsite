@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HexSoft Gym</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  
+  <body>
+    <!-- Navigation + Hero -->
+    <header id="home" class="hero">
+      <nav class="navbar">
+        <div class="logo">Hex<span>Soft</span> Gym</div>
+        <ul class="nav-links">
+          <li><a href="#home"><i class="fa-solid fa-house"></i></a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#plans">Membership Plans</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content">
+        <h1>Transform Your Body & Mind</h1>
+        <p>
+          Join our fitness community and achieve your goals with professional
+          trainers and world-class equipment.
+        </p>
+        <button onclick="scrollToPlans()">View Membership Plans</button>
+      </div>
+    </header>
+
+    <!-- Facilities Section -->
+    <section id="facilities">
+      <h2>Our Facilities</h2>
+      <div class="facilities-grid">
+        <img src="images/interior2.jpg" alt="Gym Interior" />
+        <img src="images/cardio2.jpg" alt="Cardio Area" />
+        <img src="images/interior.jpg" alt="Weightlifting Zone" />
+        <img src="images/yoga2.jpg" alt="Yoga Studio" />
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Personal Training</h3>
+          <p>One-on-one coaching tailored to your goals.</p>
+        </div>
+        <div class="service-card">
+          <h3>Group Classes</h3>
+          <p>Fun and energetic classes for all levels.</p>
+        </div>
+        <div class="service-card">
+          <h3>Nutrition Plans</h3>
+          <p>Custom meal plans to complement your workouts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section id="plans">
+      <h2>Membership Plans</h2>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <h3>Basic</h3>
+          <p>R150/month</p>
+          <ul>
+            <li>Gym Access</li>
+          </ul>
+          <button>Join Now</button>
+        </div>
+        <div class="plan-card featured">
+          <h3>Standard</h3>
+          <p>R270/month</p>
+          <ul>
+            <li>Gym + Classes</li>
+            <li>Personal Trainer (1x/month)</li>
+          </ul>
+          <button>Join Now</button>
+        </div>
+        <div class="plan-card">
+          <h3>Premium</h3>
+          <p>R500/month</p>
+          <ul>
+            <li>All Access</li>
+            <li>Unlimited PT Sessions</li>
+          </ul>
+          <button>Join Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-container">
+        <!-- Contact Details (Left) -->
+        <div class="contact-details">
+          <h3>Get in Touch</h3>
+          <p>
+            <i class="fab fa-linkedin"></i>
+            <a
+              href="https://www.linkedin.com/company/hexsoftwares/"
+              target="_blank"
+              >LinkedIn</a
+            >
+          </p>
+          <p>
+            <i class="fa-solid fa-globe"></i>
+            <a href="www.hexsoftwares.tech">www.hexsoftwares.tech</a>
+          </p>
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            <a>info@hextsoftwares.tech</a>
+          </p>
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            <a>+91-9695040540</a>
+          </p>
+        </div>
+
+        <!-- Contact Form (Right) -->
+        <div class="contact-form">
+          <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Your Message"
+              required
+            ></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 HexSoftGym | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
