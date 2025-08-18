@@ -9,10 +9,10 @@ function setActiveLink() {
   let current = 'home'; // default
 
   sections.forEach((section, index) => {
-    const sectionTop = section.offsetTop - 80; // navbar height offset
+    const sectionTop = section.offsetTop - 80; 
     const sectionHeight = section.offsetHeight;
 
-    // Normal sections
+    // sections
     if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
       current = section.getAttribute('id');
     }
